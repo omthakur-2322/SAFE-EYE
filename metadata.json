@@ -1,0 +1,6 @@
+{
+  "name": "SAFE EYE — Road Hazard Intelligence",
+  "description": "Road hazard intelligence and civic reporting platform with video footage analysis, AI damage detection, GPS tagging, interactive hazard mapping, maintenance prioritization, and PDF inspection reports.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
